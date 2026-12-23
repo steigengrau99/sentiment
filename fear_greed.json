@@ -1762,5 +1762,11 @@
     "value_classification": "Extreme Fear",
     "timestamp": "1797897600",
     "time_until_update": "34496"
+  },
+  {
+    "value": "10",
+    "value_classification": "Extreme Fear",
+    "timestamp": "1797984000",
+    "time_until_update": "35632"
   }
 ]
