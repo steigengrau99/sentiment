@@ -3634,5 +3634,17 @@
     "app": "Robinhood",
     "platform": "ios",
     "rank": null
+  },
+  {
+    "date": "2027-01-01",
+    "app": "Coinbase",
+    "platform": "ios",
+    "rank": null
+  },
+  {
+    "date": "2027-01-01",
+    "app": "Robinhood",
+    "platform": "ios",
+    "rank": null
   }
 ]
